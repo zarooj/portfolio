@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root {
+  --font-heading: var(--font-space-grotesk);
+  --font-body: var(--font-inter);
+}
+body {
+  font-family: var(--font-body);
+}
